@@ -4,6 +4,8 @@ This repo captures how to run the **Boris 3D** animation plugin/skill under **Op
 Claude Code plugin marketplace), plus a complete worked example: a 47-second Moody low-poly short
 about *why casinos have no clocks*.
 
+![Why casinos have no clocks — poster](preview/poster.jpg)
+
 It is a setup kit, not a vendored copy. The large engine packs, the Blender pack, the Kokoro voice
 models and the Python/Chrome runtimes stay on the machine and are reproducible with the scripts here.
 
@@ -65,7 +67,10 @@ cd examples/casino-clocks
 ./render.sh            # timeline -> mix -> out/final.mp4
 ```
 
-The result is 1080x1920, 30 fps, 47.1 s. A small preview is in `preview/`.
+The result is 1080x1920, 30 fps, 47.1 s. A small preview is in
+[`preview/casino-clocks-preview.mp4`](preview/casino-clocks-preview.mp4).
+
+![12-frame contact sheet from the demo](docs/images/contact-sheet.png)
 
 ## Credits
 
