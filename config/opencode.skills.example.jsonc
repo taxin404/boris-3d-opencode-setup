@@ -1,0 +1,7 @@
+{
+  // Optional: register the skill by path instead of (or in addition to) symlinks.
+  // "~/" resolves from the current user's home directory; relative paths resolve from the
+  // active OpenCode working directory. A later source wins for the same skill id.
+  "$schema": "https://opencode.ai/config.json",
+  "skills": ["~/.local/share/boris-3d/skills"]
+}

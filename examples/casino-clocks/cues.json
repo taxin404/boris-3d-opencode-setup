@@ -1,0 +1,15 @@
+[
+  { "t": 0.25, "sfx": "click", "gain": -15 },
+  { "t": 5.11, "sfx": "tick", "gain": -18 },
+  { "t": 6.56, "sfx": "whoosh", "gain": -16 },
+  { "t": 8.66, "sfx": "click", "gain": -13 },
+  { "t": 10.20, "sfx": "thud", "gain": -11 },
+  { "t": 12.36, "sfx": "whoosh", "gain": -16 },
+  { "t": 13.10, "sfx": "pop", "gain": -12 },
+  { "t": 16.08, "sfx": "click", "gain": -18 },
+  { "t": 19.58, "sfx": "whoosh", "gain": -15 },
+  { "t": 24.38, "sfx": "pop", "gain": -11 },
+  { "t": 34.98, "sfx": "pop", "gain": -11 },
+  { "t": 39.84, "sfx": "tick", "gain": -16 },
+  { "t": 44.46, "sfx": "tick", "gain": -14 }
+]

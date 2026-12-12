@@ -1,0 +1,14 @@
+# generated output
+examples/*/out/
+**/node_modules/
+*.log
+
+# never vendored: local installs and large model/runtime binaries
+.boris-3d/
+venv/
+models/
+*.onnx
+*.bin
+__pycache__/
+
+.DS_Store

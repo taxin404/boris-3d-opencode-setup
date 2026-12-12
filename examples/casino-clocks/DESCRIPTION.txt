@@ -1,0 +1,20 @@
+WHY CASINOS HAVE NO CLOCKS
+Low poly shorts (Moody look) — 1080 x 1920, 30 fps, 47.1 s
+Engine: shipped `lowpoly` engine (Boris 3D), rendered headless.
+
+Story: the house hides time on purpose. You remove the clocks, board the windows and pump in
+fake daylight; the wheel keeps about five percent of every bet; the longer players sit, the more
+that edge grinds them down. Four hours in, the math has already decided. A clock is just a
+countdown, and it is never yours. The last shot loops back to the first.
+
+Made with:
+- Voice: local Kokoro TTS (voice am_michael), generated offline.
+- Word timing: whisper-ctranslate2, 100% of the script words matched.
+- Captions: engine-burned, from the word timeline.
+- Sound: synthesized built-in effects on picture events; no music. -14.2 LUFS, TP -1.5 dBTP.
+
+Credits: characters, animation clips, sets and textures come from the Boris 3D low-poly library
+(Quaternius / Kenney and other CC0 / CC-BY authors; see the pack's
+engines/lowpoly/library/CREDITS.json for the full list and licences). The wall clock, the boarded
+window and the ceiling vent were drawn in code for this short. No real brands, people or logos;
+all names are invented.

@@ -1,0 +1,26 @@
+{
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.12,
+  "spans": true,
+  "items": [
+    { "section": 0, "text": "Casinos hide their clocks.", "gap": 0.3, "pre": 0.12 },
+    { "section": 0, "text": "That is not an accident.", "gap": 0.45 },
+
+    { "section": 1, "text": "You run a casino, and you have one problem: people know when to stop.", "gap": 0.24 },
+    { "section": 1, "text": "So you take down every clock, board up the windows, and pump in fake daylight until nobody can tell it is three in the morning.", "gap": 0.24 },
+    { "section": 1, "text": "A gambler who cannot see the sun never thinks to leave.", "gap": 0.45 },
+
+    { "section": 2, "text": "Here is the trick.", "gap": 0.3 },
+    { "section": 2, "text": "Every game gives the house a small edge: the wheel keeps about five percent of every bet.", "gap": 0.24 },
+    { "section": 2, "text": "You do not have to win a single hand.", "gap": 0.24 },
+    { "section": 2, "text": "You just need them to keep playing.", "gap": 0.24 },
+    { "section": 2, "text": "The longer they sit, the more that five percent grinds them down.", "gap": 0.24 },
+    { "section": 2, "text": "Four hours in, the math has already made up its mind.", "gap": 0.45 },
+
+    { "section": 3, "text": "They call it luck.", "gap": 0.24 },
+    { "section": 3, "text": "You call it time.", "gap": 0.45 },
+    { "section": 3, "text": "There are no clocks in a casino, because a clock is just a countdown.", "gap": 0.24 },
+    { "section": 3, "text": "And it is never yours.", "gap": 0.3 }
+  ]
+}
